@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/noorulsaba-dev">GitHub</a>
-  <a href="https://www.linkedin.com/in/noorulsaba-munawar-webdeveloper/">LinkedIn</a>
+  <a href="https://github.com/noorulsaba-dev">GitHub</a> |
+  <a href="https://www.linkedin.com/in/noorulsaba-munawar-webdeveloper/">LinkedIn</a> |
   <a href="mailto:noorulsaba842@gmail.com">Email</a>
 </p>
 
@@ -50,9 +50,9 @@
 <summary><b>📊 GitHub Statistics</b></summary>
 <br/>
 
-- **4** Public Repositories
+- **^** Public Repositories
 - **0** Stars
-- **22** Contributions in the Last Year
+- **29** Contributions in the Last Year
 - **3 Days** Longest Streak
 - **0** Followers
 
