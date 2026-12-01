@@ -50,7 +50,7 @@
 <summary><b>📊 GitHub Statistics</b></summary>
 <br/>
 
-- **^** Public Repositories
+- **6** Public Repositories
 - **0** Stars
 - **29** Contributions in the Last Year
 - **3 Days** Longest Streak
