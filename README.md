@@ -52,7 +52,7 @@
 
 - **6** Public Repositories
 - **0** Stars
-- **36** Contributions in the Last Year
+- **33** Contributions in the Last Year
 - **3 Days** Longest Streak
 - **1** Followers
 
