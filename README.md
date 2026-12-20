@@ -52,9 +52,9 @@
 
 - **6** Public Repositories
 - **0** Stars
-- **29** Contributions in the Last Year
+- **36** Contributions in the Last Year
 - **3 Days** Longest Streak
-- **0** Followers
+- **1** Followers
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=noorulsaba-dev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F257601913%3Fu%3De292a5ba1bcc9d4e0b3fb2cb7d0d0a9e93e042e7%26v%3D4" alt="GitHub Statistics" />
